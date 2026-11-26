@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Synter provides an AI-driven advertising management platform that unifies campaign creation, optimization, and reporting across 43+ ad networks including Google, Meta, LinkedIn, and Reddit. The platform combines autonomous AI agents with human strategic oversight, offering features such as cross‑channel attribution, budget safety controls, and real‑time performance dashboards. It targets growth teams, agencies, and enterprises seeking to automate media buying while maintaining brand safety and spend governance.
+Synter provides an AI‑driven advertising management platform that helps businesses plan, launch, and optimize campaigns across Google, Meta, LinkedIn, Microsoft, Reddit, X and other major ad networks. The solution integrates with large language models such as Claude, Codex, Cursor and ChatGPT to automate ad creation, audience targeting, performance analysis, and budget allocation, offering a unified interface for agencies and marketers to scale growth initiatives.
 
-**Areas:** Advertising · AI · Marketing · Automation · Platform
+**Areas:** Advertising · AI · Marketing · Automation · SaaS
 
 ## Synter on APIs.io
 
@@ -74,8 +74,8 @@ Everything profiled for Synter is published on APIs.io rather than in this repos
 
 ### APIs (2)
 
-- [Synter API](https://apis.io/apis/synterai-com/synter-api/) — API reference for Synter AI advertising platform
-- [Synter API](https://apis.io/apis/synterai-com/synterai-com-api/) — Synter API as documented publicly: 10 operations. Contract generated from the documentation by API Evangelist (2026-11-25); not the provider's own document.
+- [Synter API](https://apis.io/apis/synterai-com/synter-api/) — API for Synter AI advertising platform
+- [Synter API](https://apis.io/apis/synterai-com/synterai-com-api/) — Synter API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
 
 ### Published properties
 
@@ -126,10 +126,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://synterai.com/)
 - [Documentation](https://docs.synterai.com/)
 - [Getting started](https://docs.synterai.com/quickstart)
+- [API reference](https://docs.synterai.com/)
 - [Pricing](https://synterai.com/pricing)
-- [Support](https://synterai.com/help)
+- [Support](https://synterai.com/contact)
 - [Changelog](https://synterai.com/changelog)
-- [Blog](https://synterai.com/blog)
+- [Blog](https://synterai.com/blog/)
 - [Security](https://synterai.com/security)
 - [Compliance](https://synterai.com/trust)
 - [Terms of service](https://synterai.com/terms)
@@ -139,18 +140,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 66.7** — exemplar · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 65.9** — strong · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 62.1 |
+| Discoverability | 69.6 |
+| Contract quality | 56.0 |
 | Contract governance | 79.1 |
 | Operational transparency | 42.9 |
-| Developer ergonomics | 57.1 |
+| Developer ergonomics | 64.3 |
 | Access clarity | 71.9 |
 
-**Agent readiness 38.6** — agent-ready
+**Agent readiness 41.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,7 +162,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -176,9 +177,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
 **Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
 
